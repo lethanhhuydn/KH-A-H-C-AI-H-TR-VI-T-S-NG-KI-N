@@ -1,0 +1,6 @@
+{
+  "name": "Khóa Học AI Sáng Kiến",
+  "description": "Landing page đăng ký khóa học sử dụng AI hỗ trợ viết sáng kiến kinh nghiệm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
